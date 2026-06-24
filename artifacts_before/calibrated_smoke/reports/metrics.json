@@ -1,0 +1,145 @@
+{
+  "phones": {
+    "target_phone_accuracy": {
+      "overall": {
+        "mse": 2.0677631146704645,
+        "pearson": 0.0927044577432941,
+        "spearman": 0.20852110349217118,
+        "qwk": 0.011384062312762233
+      },
+      "by_group": {
+        "child": {
+          "mse": 2.0677631146704645,
+          "pearson": 0.0927044577432941,
+          "spearman": 0.20852110349217118
+        }
+      }
+    }
+  },
+  "words": {
+    "target_word_accuracy": {
+      "overall": {
+        "mse": 5.416036746452498,
+        "pearson": 0.13128906623166514,
+        "spearman": 0.15748519708717804,
+        "qwk": 0.03282275711159721
+      },
+      "by_group": {
+        "child": {
+          "mse": 5.416036746452498,
+          "pearson": 0.13128906623166514,
+          "spearman": 0.15748519708717804
+        }
+      }
+    },
+    "target_word_stress": {
+      "overall": {
+        "mse": 5.614645093084003,
+        "pearson": 0.0,
+        "spearman": 0.0,
+        "qwk": 0.0
+      },
+      "by_group": {
+        "child": {
+          "mse": 5.614645093084003,
+          "pearson": 0.0,
+          "spearman": 0.0
+        }
+      }
+    },
+    "target_word_total": {
+      "overall": {
+        "mse": 6.258350279714464,
+        "pearson": 0.14237864987149765,
+        "spearman": 0.15748519708717804,
+        "qwk": 0.018237082066869248
+      },
+      "by_group": {
+        "child": {
+          "mse": 6.258350279714464,
+          "pearson": 0.14237864987149765,
+          "spearman": 0.15748519708717804
+        }
+      }
+    }
+  },
+  "utterances": {
+    "target_sentence_accuracy": {
+      "overall": {
+        "mse": 1.2970666062051919,
+        "pearson": 0.15921911663962568,
+        "spearman": -0.21081851067789195,
+        "qwk": 0.16666666666666663
+      },
+      "by_group": {
+        "child": {
+          "mse": 1.2970666062051919,
+          "pearson": 0.15921911663962568,
+          "spearman": -0.21081851067789195
+        }
+      }
+    },
+    "target_sentence_completeness": {
+      "overall": {
+        "mse": 7.118720455450898,
+        "pearson": 0.0,
+        "spearman": 0.0
+      },
+      "by_group": {
+        "child": {
+          "mse": 7.118720455450898,
+          "pearson": 0.0,
+          "spearman": 0.0
+        }
+      }
+    },
+    "target_sentence_fluency": {
+      "overall": {
+        "mse": 1.4592654495039028,
+        "pearson": 0.0,
+        "spearman": 0.0,
+        "qwk": 0.0
+      },
+      "by_group": {
+        "child": {
+          "mse": 1.4592654495039028,
+          "pearson": 0.0,
+          "spearman": 0.0
+        }
+      }
+    },
+    "target_sentence_prosodic": {
+      "overall": {
+        "mse": 0.6089979174719247,
+        "pearson": -0.9240616158156039,
+        "spearman": -0.7745966692414834,
+        "qwk": -0.6000000000000001
+      },
+      "by_group": {
+        "child": {
+          "mse": 0.6089979174719247,
+          "pearson": -0.9240616158156039,
+          "spearman": -0.7745966692414834
+        }
+      }
+    },
+    "target_sentence_total": {
+      "overall": {
+        "mse": 1.5144687554859502,
+        "pearson": -0.8881405560272668,
+        "spearman": -0.8944271909999159,
+        "qwk": -0.2857142857142858
+      },
+      "by_group": {
+        "child": {
+          "mse": 1.5144687554859502,
+          "pearson": -0.8881405560272668,
+          "spearman": -0.8944271909999159
+        }
+      }
+    }
+  },
+  "loss": {
+    "mean_total_loss": 41.22575664520264
+  }
+}

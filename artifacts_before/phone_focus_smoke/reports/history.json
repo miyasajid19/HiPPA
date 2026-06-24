@@ -1,0 +1,12 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 158.05392456054688,
+    "selection_score": -0.3823224775953391,
+    "phone_pearson": -0.2794201567660545,
+    "phone_spearman": -0.37505980384377385,
+    "phone_qwk": 0.0,
+    "word_total_pearson": 0.0,
+    "sentence_total_pearson": 0.0
+  }
+]

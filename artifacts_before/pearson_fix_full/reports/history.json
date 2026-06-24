@@ -1,0 +1,34 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 23.929216176986696,
+    "selection_score": 0.2414432924470262,
+    "phone_pearson": 0.2839709403109923,
+    "word_total_pearson": 0.27758325749482554,
+    "sentence_total_pearson": 0.15848399378876507
+  },
+  {
+    "epoch": 2,
+    "train_loss": 19.514118209171293,
+    "selection_score": 0.12258836929742786,
+    "phone_pearson": 0.14647636303235548,
+    "word_total_pearson": 0.04383048339901445,
+    "sentence_total_pearson": 0.19141770940049163
+  },
+  {
+    "epoch": 3,
+    "train_loss": 18.851351810455323,
+    "selection_score": 0.35719850160325467,
+    "phone_pearson": 0.3330943997354185,
+    "word_total_pearson": 0.32414690050407374,
+    "sentence_total_pearson": 0.4405296063491224
+  },
+  {
+    "epoch": 4,
+    "train_loss": 16.91661528301239,
+    "selection_score": 0.37875135851259323,
+    "phone_pearson": 0.3691169582658713,
+    "word_total_pearson": 0.3732292669741472,
+    "sentence_total_pearson": 0.4153508194293721
+  }
+]
